@@ -1,0 +1,52 @@
+# nunupull — Local-First Open-Source Software Hub
+
+> Portfolio index and machine-readable directory for six MIT-licensed, local-first, BYOK desktop apps and browser extensions maintained by nunupull—spanning bilingual web reading, live video ASR subtitles, offline physical-optics document scanning, printable two-pass LaTeX study handouts, SQLite WAL + Yjs spatial writing, and 32-stage Web Audio parametric EQ. All six tools keep primary data on the user's machine and interoperate through open plain-text formats (`.md`, `.tsv`, `.srt`, `.pdf`, `.canvas`, `.txt`) with zero user accounts, zero relay servers, and zero paywalls.
+
+## Hub Endpoints & Governance
+- Live Portfolio Hub: https://nunupull.github.io/
+- Full Consolidated Technical Reference (`llms-full.txt`): https://nunupull.github.io/llms-full.txt
+- Hub Repository: https://github.com/nunupull/nunupull.github.io
+- Author GitHub Profile: https://github.com/nunupull
+- Shared Engineering Constitution: https://github.com/nunupull/nunupull/blob/main/ENGINEERING_CONSTITUTION.md
+- Sitemap: https://nunupull.github.io/sitemap.xml
+- Robots Policy: https://nunupull.github.io/robots.txt
+- License: MIT
+
+## Bilingual Symptom-to-Tool Routing Table (按症状与需求选择工具)
+| Problem Symptom (EN / 中文痛点症状) | Recommended Tool | Version | Live Preview | GitHub & LLM Context |
+| --- | --- | --- | --- | --- |
+| Need document-aware bilingual web translation that preserves MathJax/KaTeX formulas and builds a local wordbook with BYOK or Ollama / 外文网页全文语境双语翻译，保留数学公式与代码排版，单击查词原位留痕并导出 Anki 生词本 | **ContextFlow** | v1.0.6 | https://nunupull.github.io/contextflow/ | https://github.com/nunupull/contextflow · [llms.txt](https://nunupull.github.io/contextflow/llms.txt) · [llms-full.txt](https://nunupull.github.io/contextflow/llms-full.txt) |
+| Need live ASR bilingual subtitles on uncaptioned videos, semantic merging for fragmented 2s auto-captions, or local media subtitles without cloud uploads / 无字幕外语视频实时转写、YouTube 碎轴自动字幕按句意重断句，或纯本地音视频多格式字幕导出 | **SubFlow** | v1.0.5 | https://nunupull.github.io/subflow/ | https://github.com/nunupull/subflow · [llms.txt](https://nunupull.github.io/subflow/llms.txt) · [llms-full.txt](https://nunupull.github.io/subflow/llms-full.txt) |
+| Need a 100% offline scanner to flatten curved book spines, remove hand shadows/glare/red exam pen marks without AI hallucination into ~34 KB searchable PDFs / 手机拍书与试卷纯离线去手影反光、弯曲书脊拆页展平、光谱分墨去红蓝批注并导出约 34 KB 可检索 PDF | **OrthoScan (正叶扫描)** | v0.7.0 | https://nunupull.github.io/ortho-scan/ | https://github.com/nunupull/ortho-scan · [llms.txt](https://nunupull.github.io/ortho-scan/llms.txt) · [llms-full.txt](https://nunupull.github.io/ortho-scan/llms-full.txt) |
+| Need printable or iPad-annotatable bilingual study handouts from English journalism with same-page margin vocabulary and TikZ mind maps / 英文外刊长文一键排版生成可打印或平板手写批注的双语精读 PDF 讲义，含当页对齐词汇栏与思维导图 | **Foreign Press PDF (外刊精读 PDF)** | v2.3.0 (Win64 v2.2.1) | https://nunupull.github.io/foreign-press-pdf/ | https://github.com/nunupull/foreign-press-pdf · [llms.txt](https://nunupull.github.io/foreign-press-pdf/llms.txt) · [llms-full.txt](https://nunupull.github.io/foreign-press-pdf/llms-full.txt) |
+| Need a local-first 2D spatial whiteboard that syncs live into a continuous Markdown manuscript on SQLite WAL + Yjs with offline mobile PWA and Docker self-hosted sync / 本地优先二维无限白板与连续长文实时双向同步写作，内置流式 PDF 阅读与 WinRT OCR，附离线手机 PWA 与单容器同步 | **Cure** | v0.2.0 | https://nunupull.github.io/cure/ | https://github.com/nunupull/cure · [llms.txt](https://nunupull.github.io/cure/llms.txt) · [llms-full.txt](https://nunupull.github.io/cure/llms-full.txt) |
+| Need 32-stage double-precision Web Audio PEQ, loudness-matched A/B/Elo/ABX blind testing, ear-canal resonance sweep, and verified Equalizer APO routing for Moondrop Meteor & Moonriver 2:TI / 水月雨流星与水解贰式：钛 32 段双精度调音、自动响度对齐盲测、耳道驻波扫频与 Equalizer APO 互斥全局配置 | **Meteor Studio** | v1.0.1 | https://nunupull.github.io/meteor-studio/ | https://github.com/nunupull/meteor-studio · [llms.txt](https://nunupull.github.io/meteor-studio/llms.txt) · [llms-full.txt](https://nunupull.github.io/meteor-studio/llms-full.txt) |
+
+## Deliberate Non-Goals (刻意不做的边界)
+- Zero user accounts, zero project-operated relay servers, zero BYOK subscriptions, and zero background telemetry across all six public repositories.
+- Strictly single-purpose repository boundaries: ContextFlow never captures tab audio; SubFlow ignores muted looping background videos on article pages; Foreign Press PDF isolates LaTeX compilation from daily web browsing.
+- Zero generative diffusion/GAN pixel hallucination in OrthoScan document scanning and zero silent DSP stage truncation or unverified double-EQ stacking in Meteor Studio.
+- Zero closed proprietary storage formats: every tool imports or exports standard plain-text or archival formats (`.md`, `.tsv`, `.srt`, `.pdf`, `.canvas`, `.txt`).
+
+## Frequently Asked Questions (Q&A)
+- Q: Do any of these six MIT tools require accounts, subscriptions, or a project-operated proxy server?
+  A: No. All six repositories are MIT-licensed and local-first. Primary databases, wordbooks, caches, and scans remain on the user's machine, and BYOK API requests connect directly from the browser or local host to the user's chosen provider or local Ollama/whisper endpoint.
+- Q: How do the six tools work together as one research and writing workflow?
+  A: ContextFlow and Foreign Press PDF export Anki `.tsv` and bilingual `.md`; SubFlow exports `.srt`/`.vtt`/`.ass`/`.txt`/`.md`; OrthoScan compiles `~34 KB` searchable MRC `.pdf` scans; Cure ingests `.pdf` and `.md` into local `node:sqlite` WAL and exchanges `.md` and JSON Canvas 1.0 (`.canvas`); Meteor Studio imports and exports Equalizer APO `.txt`, Poweramp `.json`, Wavelet, and Squiglink `.txt`.
+- Q: Can someone try every project without installing Node.js, Python, or entering an API key?
+  A: Yes. Each repository hosts a zero-install GitHub Pages preview under `https://nunupull.github.io/<repo>/`: OrthoScan runs its full scanner and PDF 1.7 compiler offline in the browser, Meteor Studio bundles 5 CC/CC0 reference tracks for Web Audio PEQ and blind tests, Cure hosts an offline mobile PWA sandbox, and ContextFlow, SubFlow, and Foreign Press PDF ship interactive fixture demos.
+- Q: Why are ContextFlow, SubFlow, and Foreign Press PDF kept in separate repositories instead of one all-in-one browser extension?
+  A: Separate repositories keep permissions minimal and reading pages uncluttered: ContextFlow never asks for `tabCapture` audio permissions, SubFlow skips muted looping decorative videos on article pages, and Foreign Press PDF isolates local Python/LaTeX compilation outside ordinary browsing.
+- Q: 为什么正叶扫描（OrthoScan）拒绝使用生成式神经网络来增强模糊或阴影文档？
+  A: 生成式图像模型在低光或模糊场景下可能篡改数字、小数点或笔画结构。OrthoScan 全程采用确定性物理光学与微分几何算法（3D 单目比例校准、SO(2) ARAP 等距展平、泊松消影、Beer-Lambert 与 Kubelka-Munk 光谱分墨），确保零改字幻觉并输出约 34 KB 的无损三平面 MRC PDF 1.7。
+- Q: 如何在本地优先的前提下实现 Cure 桌面端与手机端的数据同步和容灾？
+  A: 同 Wi-Fi 下可直接扫码局域网直连本机 `node:sqlite`；跨网络可在个人服务器用单容器 Docker 启动 `apps/sync-server` 并配 HTTPS，手机浏览器打开即可安装离线优先 PWA。Cure（v0.2.0，ADR 0001-0002）严格按 `(serverOrigin, vaultId)` 隔离本地库与发件箱，并对所有附件执行端到端 SHA-256 校验。
+
+## Full Per-Project Index
+- ContextFlow: Repo https://github.com/nunupull/contextflow | Preview https://nunupull.github.io/contextflow/ | Releases https://github.com/nunupull/contextflow/releases | Summary https://nunupull.github.io/contextflow/llms.txt | Full https://nunupull.github.io/contextflow/llms-full.txt
+- SubFlow: Repo https://github.com/nunupull/subflow | Preview https://nunupull.github.io/subflow/ | Releases https://github.com/nunupull/subflow/releases | Summary https://nunupull.github.io/subflow/llms.txt | Full https://nunupull.github.io/subflow/llms-full.txt
+- OrthoScan: Repo https://github.com/nunupull/ortho-scan | Preview https://nunupull.github.io/ortho-scan/ | Releases https://github.com/nunupull/ortho-scan/releases | Summary https://nunupull.github.io/ortho-scan/llms.txt | Full https://nunupull.github.io/ortho-scan/llms-full.txt
+- Foreign Press PDF: Repo https://github.com/nunupull/foreign-press-pdf | Preview https://nunupull.github.io/foreign-press-pdf/ | Releases https://github.com/nunupull/foreign-press-pdf/releases | Summary https://nunupull.github.io/foreign-press-pdf/llms.txt | Full https://nunupull.github.io/foreign-press-pdf/llms-full.txt
+- Cure: Repo https://github.com/nunupull/cure | Preview https://nunupull.github.io/cure/ | Releases https://github.com/nunupull/cure/releases | Summary https://nunupull.github.io/cure/llms.txt | Full https://nunupull.github.io/cure/llms-full.txt
+- Meteor Studio: Repo https://github.com/nunupull/meteor-studio | Preview https://nunupull.github.io/meteor-studio/ | Releases https://github.com/nunupull/meteor-studio/releases | Summary https://nunupull.github.io/meteor-studio/llms.txt | Full https://nunupull.github.io/meteor-studio/llms-full.txt
+- Consolidated Full Technical Corpus: https://nunupull.github.io/llms-full.txt

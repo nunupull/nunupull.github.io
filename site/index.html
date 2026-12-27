@@ -1,0 +1,1575 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light" data-lang="both">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>nunupull — Local-First Open-Source Software Hub (MIT)</title>
+  <meta name="description" content="Open-source (MIT) local-first, BYOK desktop apps and browser extensions by nunupull: ContextFlow, SubFlow, OrthoScan, Foreign Press PDF, Cure, and Meteor Studio linked through open plain-text formats." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="nunupull — Local-First Open-Source Software Hub (MIT)" />
+  <meta property="og:description" content="Six MIT local-first, BYOK tools for bilingual web reading, live video ASR subtitles, offline physical-optics scanning, two-pass LaTeX handouts, SQLite WAL spatial writing, and 32-stage Web Audio PEQ." />
+  <meta property="og:url" content="https://nunupull.github.io/" />
+  <meta property="og:image" content="https://nunupull.github.io/social-preview.png" />
+  <meta property="og:image:width" content="1280" />
+  <meta property="og:image:height" content="640" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="nunupull — Local-First Open-Source Software Hub (MIT)" />
+  <meta name="twitter:description" content="Six MIT local-first tools connected by open formats (.md, .tsv, .srt, .pdf, .canvas, .txt) with zero accounts, zero relay servers, and zero paywalls." />
+  <meta name="twitter:image" content="https://nunupull.github.io/social-preview.png" />
+  <link rel="canonical" href="https://nunupull.github.io/" />
+  <link rel="alternate" type="text/plain" title="LLM Summary (llms.txt)" href="https://nunupull.github.io/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLM Full Reference (llms-full.txt)" href="https://nunupull.github.io/llms-full.txt" />
+  <link rel="icon" type="image/svg+xml" href="./icon.svg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "@id": "https://nunupull.github.io/#collection",
+        "url": "https://nunupull.github.io/",
+        "name": "nunupull — Local-First Open-Source Software Hub",
+        "alternateName": "nunupull 本地优先开源工具集",
+        "description": "Portfolio and workflow index for six MIT-licensed, local-first, BYOK desktop apps and browser extensions connected through open plain-text formats (.md, .tsv, .srt, .pdf, .canvas, .txt).",
+        "inLanguage": ["en", "zh-CN"],
+        "isAccessibleForFree": true,
+        "author": {
+          "@type": "Person",
+          "name": "nunupull",
+          "url": "https://github.com/nunupull"
+        },
+        "mainEntity": {
+          "@id": "https://nunupull.github.io/#catalog"
+        }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://nunupull.github.io/#catalog",
+        "name": "Public MIT Open-Source Software by nunupull",
+        "numberOfItems": 6,
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "ContextFlow",
+              "alternateName": "ContextFlow 全文语境双语网页翻译与本地生词本扩展",
+              "applicationCategory": "BrowserApplication",
+              "operatingSystem": "Chrome, Microsoft Edge (Manifest V3)",
+              "softwareVersion": "1.0.6",
+              "url": "https://nunupull.github.io/contextflow/",
+              "codeRepository": "https://github.com/nunupull/contextflow",
+              "downloadUrl": "https://github.com/nunupull/contextflow/releases",
+              "license": "https://opensource.org/licenses/MIT",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "screenshot": "https://nunupull.github.io/contextflow/social-preview.png",
+              "description": "Open-source BYOK Chrome and Edge extension for document-aware bilingual web translation, MathJax/KaTeX formula preservation, click-word contextual glosses, and a local IndexedDB wordbook with Anki TSV and Markdown export.",
+              "featureList": [
+                "Full-document theme and terminology extraction with byte-identical static system prefix for Prefix Cache",
+                "Context-fingerprinted IndexedDB local cache (p2/d2) and lossless MathJax/KaTeX/code preservation",
+                "Speculative zero-token TLS prewarm and SSE TTFT probe (6.03x P50 speedup under 200ms RTT)"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "SubFlow",
+              "alternateName": "SubFlow 网页视频实时语音转写与语义重断句双语字幕扩展",
+              "applicationCategory": "BrowserApplication",
+              "operatingSystem": "Chrome 116+, Microsoft Edge 116+ (Manifest V3), Python 3.12+ optional loopback helper",
+              "softwareVersion": "1.0.5",
+              "url": "https://nunupull.github.io/subflow/",
+              "codeRepository": "https://github.com/nunupull/subflow",
+              "downloadUrl": "https://github.com/nunupull/subflow/releases",
+              "license": "https://opensource.org/licenses/MIT",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "screenshot": "https://nunupull.github.io/subflow/social-preview.png",
+              "description": "Open-source BYOK Chrome and Edge extension for live tab audio ASR on uncaptioned web videos, semantic sentence merging of fragmented auto-captions, vocal interlude splitting, and browser-local media transcription in 6 export formats.",
+              "featureList": [
+                "Offscreen AudioWorklet 16 kHz mono PCM resampling for live uncaptioned video ASR",
+                "Semantic merging of 2-second auto-captions with sustained vocal cadence, >= 2400ms interlude splitting, and ad epoch isolation",
+                "Browser-local audio/video studio exporting SRT, VTT, ASS, TXT, Markdown, and .aisub.json"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "OrthoScan",
+              "alternateName": "正叶扫描 离线物理光学与微分几何文档扫描工具",
+              "applicationCategory": "UtilitiesApplication",
+              "operatingSystem": "Web Browser (Zero-Install Offline), Windows 10/11 Portable (WinRT OCR), Node.js 22+ CLI",
+              "softwareVersion": "0.7.0",
+              "url": "https://nunupull.github.io/ortho-scan/",
+              "codeRepository": "https://github.com/nunupull/ortho-scan",
+              "downloadUrl": "https://github.com/nunupull/ortho-scan/releases",
+              "license": "https://opensource.org/licenses/MIT",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "screenshot": "https://nunupull.github.io/ortho-scan/social-preview.png",
+              "description": "100% offline, zero-dependency physical-optics and differential-geometry document scanner reconstructing tilted, shadowed, curved, crumpled, Moire-corrupted, or glaring photos into ~34 KB lossless 3-plane MRC or SDF vector PDF 1.7 files.",
+              "featureList": [
+                "Messy desk quad crop (6.1 px corner error) and vanishing-point 3D metric aspect recovery (1.55% error at 38 deg)",
+                "45x31 SO(2) ARAP isometric flattening, curved book-spine split (-94.4% width error), and 12MP Poisson deshadowing (P50 1091 ms)",
+                "Kubelka-Munk spectral ink unmixing (clean-black exam cleanup and ink-notes extraction) to ~34 KB MRC PDF 1.7 with /OCG layers and per-word WinRT OCR"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 4,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Foreign Press PDF",
+              "alternateName": "外刊精读 PDF 双语打印讲义排版工具",
+              "applicationCategory": "EducationalApplication",
+              "operatingSystem": "Windows 10/11 x64 Portable (Chrome/Edge MV3 + Python + Tectonic), Cross-Platform Python CLI",
+              "softwareVersion": "2.3.0",
+              "url": "https://nunupull.github.io/foreign-press-pdf/",
+              "codeRepository": "https://github.com/nunupull/foreign-press-pdf",
+              "downloadUrl": "https://github.com/nunupull/foreign-press-pdf/releases",
+              "license": "https://opensource.org/licenses/MIT",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "screenshot": "https://nunupull.github.io/foreign-press-pdf/social-preview.png",
+              "description": "Chrome and Edge extension with zero-dependency local Python native messaging host and two-pass XeLaTeX/Tectonic engine that turns English articles into printable bilingual study PDFs with page-aligned margin vocabulary, TikZ mind maps, and Anki TSV/Markdown exports.",
+              "featureList": [
+                "Two-pass zsavepos page-aligned margin vocabulary capping overflow at 2 high-priority cards with P-page badges",
+                "Self-measuring TikZ mind maps, writing practice lines, layered sentence breakdowns, and companion .tsv/.md/.tex exports",
+                "15-publication top-down DOM extractor (P50 ~7.5 ms on 3,192 nodes) with static Prefix Cache prompt alignment"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 5,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Cure",
+              "alternateName": "Cure 本地优先二维白板与连续长文实时同步写作应用",
+              "applicationCategory": "ProductivityApplication",
+              "operatingSystem": "Windows Electron Desktop, Offline-First Mobile PWA, Single-Container Docker Sync Server",
+              "softwareVersion": "0.2.0",
+              "url": "https://nunupull.github.io/cure/",
+              "codeRepository": "https://github.com/nunupull/cure",
+              "downloadUrl": "https://github.com/nunupull/cure/releases",
+              "license": "https://opensource.org/licenses/MIT",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "screenshot": "https://nunupull.github.io/cure/social-preview.png",
+              "description": "Local-first spatial whiteboard and continuous long-form manuscript writing app built on Node 24 node:sqlite WAL and Yjs CRDT, paired with an offline-first mobile PWA, streaming PDF reader with WinRT OCR, and single-container self-hosted sync server.",
+              "featureList": [
+                "Four live synchronized projections (Whiteboard, Split Desk, Manuscript, Mind Map) backed by one Yjs Y.Doc",
+                "Hybrid multi-LOD canvas indexing 10,000 cards in 47 ms and rendering 9,200 visible cards at 8.00 ms/frame",
+                "Strict (serverOrigin, vaultId) vault isolation, SHA-256 attachment integrity, and bidirectional Markdown (.md) and JSON Canvas (.canvas) portability"
+              ]
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 6,
+            "item": {
+              "@type": "SoftwareApplication",
+              "name": "Meteor Studio",
+              "alternateName": "Meteor Studio 水月雨流星 32 段双精度调音与响度对齐盲测台",
+              "applicationCategory": "MultimediaApplication",
+              "operatingSystem": "Web Browser (Web Audio API), Windows 10/11 Electron Desktop (Equalizer APO Bridge)",
+              "softwareVersion": "1.0.1",
+              "url": "https://nunupull.github.io/meteor-studio/",
+              "codeRepository": "https://github.com/nunupull/meteor-studio",
+              "downloadUrl": "https://github.com/nunupull/meteor-studio/releases",
+              "license": "https://opensource.org/licenses/MIT",
+              "isAccessibleForFree": true,
+              "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+              "screenshot": "https://nunupull.github.io/meteor-studio/social-preview.png",
+              "description": "32-stage double-precision Web Audio parametric EQ workbench, loudness-matched A/B, Elo and ABX blind-test studio, ear-canal resonance sweep generator, and verified Equalizer APO bridge for Moondrop Meteor and Moonriver 2:TI.",
+              "featureList": [
+                "Unified 32-stage double-precision DF2T DSP budget shared identically across FR graph, -1.5 dB preamp, AudioWorklet, and APO export",
+                "Loudness-matched band-by-band A/B, Elo tournament, and ABX blind tests plus -12 dBFS hard-capped 4 kHz to 11.5 kHz ear-canal sweep",
+                "Verified mutually exclusive Equalizer APO bridge preventing double-EQ stacking plus Poweramp JSON, Wavelet, and Squiglink import/export"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Do any of these six MIT tools require user accounts, cloud subscriptions, or relay servers?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. All six tools are MIT-licensed and local-first. Primary databases, wordbooks, caches, and scans remain on your machine. When LLM or ASR APIs are used in ContextFlow, SubFlow, or Foreign Press PDF, requests connect directly from your browser or local host to your own API key (BYOK) or local Ollama/whisper endpoints."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do the six single-purpose tools connect together without vendor lock-in?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "They exchange standard open files: ContextFlow and Foreign Press PDF export Anki .tsv and bilingual .md; SubFlow exports .srt, .vtt, .ass, .txt, and .md transcripts; OrthoScan produces ~34 KB searchable MRC .pdf files; Cure imports .pdf and .md directly into local SQLite WAL and exchanges .md and JSON Canvas 1.0 (.canvas); Meteor Studio imports and exports Equalizer APO .txt, Poweramp .json, and Squiglink .txt."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why are web reading (ContextFlow), video subtitles (SubFlow), and printable handouts (Foreign Press PDF) separate repositories?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Separation keeps browser permissions minimal and reading pages free of clutter: ContextFlow never requests tabCapture audio permissions, SubFlow explicitly ignores muted looping background videos on article pages, and Foreign Press PDF isolates local Python/LaTeX compilation outside everyday page browsing."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I try these tools immediately without installing Node.js, Python, or entering an API key?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Every repository publishes a zero-install GitHub Pages preview under https://nunupull.github.io/<repo>/: OrthoScan runs its full optical scanner and PDF 1.7 compiler offline in the browser, Meteor Studio ships 5 CC/CC0 reference tracks for Web Audio PEQ and blind tests, Cure hosts an interactive mobile PWA sandbox, and ContextFlow, SubFlow, and Foreign Press PDF provide live interactive fixtures."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "为什么正叶扫描（OrthoScan）不使用生成式神经网络来增强模糊或有阴影的文档照片？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "生成式图像修复模型在低光照或低分辨率下可能把模糊数字或小数点改写出错。OrthoScan 全程采用确定性物理光学与微分几何算法（3D 单目比例校准、SO(2) ARAP 等距展平、泊松消影、Beer-Lambert 与 Kubelka-Munk 光谱分墨），确保笔画零幻觉并导出单页约 34 KB 的无损三平面 MRC PDF 1.7。"
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "如何在阅读外刊、观看公开课、纸质扫描与论文写作之间打通本地数据流？",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "在线精读用 ContextFlow 导出 .md 与 Anki .tsv；无字幕公开课用 SubFlow 导出双语 .srt 与 .md；需要纸质或平板批注用 Foreign Press PDF 生成当页对齐讲义 .pdf；纸质书或试卷用 OrthoScan 扫描成可检索小体积 .pdf；最后全部拖入 Cure 的本地 SQLite 白板整理卡片并同步导出连续 Markdown 长文。"
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+  <style>
+    @font-face {
+      font-family: "Newsreader";
+      src: url("./fonts/newsreader-normal.woff2") format("woff2");
+      font-weight: 200 800;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "IBM Plex Sans";
+      src: url("./fonts/ibm-plex-sans-normal.woff2") format("woff2");
+      font-weight: 300 700;
+      font-style: normal;
+      font-display: swap;
+    }
+    @font-face {
+      font-family: "JetBrains Mono";
+      src: url("./fonts/jetbrains-mono-normal.woff2") format("woff2");
+      font-weight: 400 700;
+      font-style: normal;
+      font-display: swap;
+    }
+
+    :root,
+    html[data-theme="light"] {
+      --bg: #F9F9F9;
+      --surface: #FFFFFF;
+      --ink: #111111;
+      --muted: #636363;
+      --accent: #D8613C;
+      --accent-ink: #111111;
+      --border: #D6D6D6;
+      --border-adaptive: color-mix(in srgb, currentColor 18%, transparent);
+      --border-strong: color-mix(in srgb, currentColor 36%, transparent);
+      --pill-bg: #EFEFED;
+      --font-serif: "Newsreader", "Noto Serif SC", "Songti SC", Georgia, serif;
+      --font-sans: "IBM Plex Sans", "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", sans-serif;
+      --font-mono: "JetBrains Mono", Consolas, "Noto Sans SC", "PingFang SC", "Microsoft YaHei UI", monospace;
+    }
+
+    html[data-theme="dark"] {
+      --bg: #1D201F;
+      --surface: #282B2A;
+      --ink: #FFFFFF;
+      --muted: #B0B1B1;
+      --accent: #FFDE0D;
+      --accent-ink: #1D201F;
+      --border: #414443;
+      --border-adaptive: color-mix(in srgb, currentColor 20%, transparent);
+      --border-strong: color-mix(in srgb, currentColor 40%, transparent);
+      --pill-bg: #2E3230;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: var(--bg);
+      color: var(--ink);
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 24px;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 2px solid var(--accent);
+      outline-offset: 2px;
+    }
+
+    html[data-lang="en"] .lang-zh {
+      display: none;
+    }
+
+    html[data-lang="zh"] .lang-en {
+      display: none;
+    }
+
+    .tabular {
+      font-variant-numeric: tabular-nums;
+    }
+
+    .shell {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 36px;
+    }
+
+    /* Top masthead: crisp single-line navigation */
+    .masthead {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: color-mix(in srgb, var(--bg) 92%, transparent);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-adaptive);
+    }
+
+    .masthead-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 36px;
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-mono);
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+
+    .brand img {
+      width: 24px;
+      height: 24px;
+      display: block;
+    }
+
+    .top-nav {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 14px;
+      color: var(--muted);
+    }
+
+    .top-nav a {
+      padding: 4px 0;
+      transition: color 140ms ease;
+      white-space: nowrap;
+    }
+
+    .top-nav a:hover {
+      color: var(--ink);
+    }
+
+    .controls {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .seg-group {
+      display: inline-flex;
+      align-items: center;
+      border: 1px solid var(--border-adaptive);
+      border-radius: 6px;
+      overflow: hidden;
+      background: var(--surface);
+    }
+
+    .seg-btn {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 16px;
+      padding: 6px 10px;
+      cursor: pointer;
+      transition: background-color 140ms ease, color 140ms ease;
+    }
+
+    .seg-btn + .seg-btn {
+      border-left: 1px solid var(--border-adaptive);
+    }
+
+    .seg-btn[aria-pressed="true"] {
+      background: var(--ink);
+      color: var(--bg);
+    }
+
+    .seg-btn:hover:not([aria-pressed="true"]) {
+      color: var(--ink);
+    }
+
+    /* WP-02 Four-Corner 80:20 Refined Poster Hero */
+    .wp-02-poster {
+      min-height: 292px;
+      padding: 36px 0 32px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      border-bottom: 1px solid var(--border-adaptive);
+    }
+
+    .wp-02-poster-row {
+      display: grid;
+      grid-template-columns: 4fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .wp-02-poster-row--bottom {
+      align-items: end;
+    }
+
+    .wp-02-poster-h1 {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: clamp(36px, 3.85vw, 54px);
+      font-weight: 300;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      font-optical-sizing: auto;
+      max-width: 960px;
+    }
+
+    .hero-zh-line {
+      display: block;
+      margin-top: 12px;
+      font-family: var(--font-sans);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 30px;
+      color: var(--muted);
+      letter-spacing: -0.01em;
+    }
+
+    html[data-lang="zh"] .hero-zh-line {
+      margin-top: 0;
+      font-size: clamp(32px, 3.8vw, 48px);
+      font-weight: 500;
+      line-height: 1.2;
+      color: var(--ink);
+    }
+
+    .poster-ledger {
+      margin: 4px 0 0;
+      padding: 0;
+      list-style: none;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 22px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .poster-ledger strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .hero-lead {
+      max-width: 760px;
+      margin: 0 0 20px;
+      font-size: 16px;
+      line-height: 26px;
+      color: var(--ink);
+    }
+
+    .hero-lead .lang-zh {
+      display: block;
+      margin-top: 6px;
+      font-size: 15px;
+      line-height: 24px;
+      color: var(--muted);
+    }
+
+    html[data-lang="zh"] .hero-lead .lang-zh {
+      margin-top: 0;
+      font-size: 16px;
+      color: var(--ink);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 9px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 20px;
+      transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+    }
+
+    .btn-primary {
+      background: var(--ink);
+      color: var(--bg);
+      border: 1px solid var(--ink);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
+    .btn-secondary {
+      background: var(--surface);
+      color: var(--ink);
+      border: 1px solid var(--border-adaptive);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--ink);
+    }
+
+    .poster-stamp {
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--muted);
+    }
+
+    .accent-rule {
+      width: 44px;
+      height: 3px;
+      background: var(--accent);
+      margin: 0 0 10px auto;
+    }
+
+    /* Section chrome */
+    .section {
+      padding: 38px 0;
+      border-bottom: 1px solid var(--border-adaptive);
+    }
+
+    .section:last-of-type {
+      border-bottom: 0;
+    }
+
+    .section-head {
+      display: grid;
+      grid-template-columns: 3fr 1fr;
+      gap: 24px;
+      align-items: end;
+      margin-bottom: 20px;
+    }
+
+    .section-title {
+      margin: 0;
+      font-family: var(--font-serif);
+      font-size: 30px;
+      font-weight: 400;
+      line-height: 36px;
+      letter-spacing: -0.02em;
+    }
+
+    .section-title .lang-zh {
+      font-family: var(--font-sans);
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-left: 12px;
+    }
+
+    html[data-lang="zh"] .section-title .lang-zh {
+      font-size: 26px;
+      color: var(--ink);
+      margin-left: 0;
+    }
+
+    .section-meta {
+      margin: 0;
+      text-align: right;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 20px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* WP-05 8:42:50 Hairline Index + :has() Hover Focus */
+    .wp-05-index {
+      border-bottom: 1px solid var(--border-adaptive);
+    }
+
+    .wp-05-row {
+      display: grid;
+      grid-template-columns: 10fr 40fr 50fr;
+      gap: 24px;
+      padding: 24px 0;
+      border-top: 1px solid var(--border-adaptive);
+      transition: opacity 160ms ease;
+    }
+
+    .wp-05-index:has(.wp-05-row:hover) .wp-05-row:not(:hover) {
+      opacity: 0.36;
+    }
+
+    .row-anchor {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding-top: 4px;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 18px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .row-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: var(--ink);
+      font-weight: 600;
+      letter-spacing: 0.03em;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .row-identity h3 {
+      margin: 0 0 6px;
+      font-family: var(--font-serif);
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 30px;
+      letter-spacing: -0.02em;
+    }
+
+    .row-identity h3 a:hover {
+      color: var(--accent);
+    }
+
+    .row-alt-name {
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--muted);
+      margin-left: 8px;
+    }
+
+    .row-summary {
+      margin: 0 0 8px;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink);
+    }
+
+    .row-summary .lang-zh {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+    }
+
+    html[data-lang="zh"] .row-summary .lang-zh {
+      margin-top: 0;
+      color: var(--ink);
+    }
+
+    .row-platform {
+      margin: 0;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 18px;
+      color: var(--muted);
+    }
+
+    .row-detail {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .row-spec {
+      margin: 0;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .row-spec .lang-zh {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+    }
+
+    html[data-lang="zh"] .row-spec .lang-zh {
+      margin-top: 0;
+      color: var(--ink);
+    }
+
+    .row-links {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px 16px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 20px;
+    }
+
+    .row-links a {
+      color: var(--ink);
+      border-bottom: 1px solid var(--border-adaptive);
+      padding-bottom: 1px;
+      transition: border-color 140ms ease, color 140ms ease;
+    }
+
+    .row-links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .row-links a.link-primary {
+      font-weight: 600;
+      border-bottom-color: var(--accent);
+    }
+
+    /* Editorial hairline tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+
+    .ed-table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+      font-size: 14px;
+      line-height: 22px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .ed-table th {
+      padding: 12px 16px 12px 0;
+      border-top: 1px solid var(--ink);
+      border-bottom: 1px solid var(--border-adaptive);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+      vertical-align: bottom;
+    }
+
+    .ed-table td {
+      padding: 16px 16px 16px 0;
+      border-bottom: 1px solid var(--border-adaptive);
+      vertical-align: top;
+    }
+
+    .ed-table td .lang-zh {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+    }
+
+    html[data-lang="zh"] .ed-table td .lang-zh {
+      margin-top: 0;
+      color: var(--ink);
+    }
+
+    .mono-badge {
+      display: inline-block;
+      padding: 2px 7px;
+      border: 1px solid var(--border-adaptive);
+      border-radius: 4px;
+      background: var(--surface);
+      font-family: var(--font-mono);
+      font-size: 12px;
+      line-height: 18px;
+      font-weight: 600;
+      color: var(--ink);
+      white-space: nowrap;
+    }
+
+    .table-link {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      font-weight: 600;
+      border-bottom: 1px solid var(--accent);
+      padding-bottom: 1px;
+      white-space: nowrap;
+    }
+
+    .table-link:hover {
+      color: var(--accent);
+    }
+
+    /* Deliberate Non-Goals hairline grid */
+    .boundary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px 40px;
+    }
+
+    .boundary-item {
+      padding-top: 18px;
+      border-top: 1px solid var(--border-adaptive);
+    }
+
+    .boundary-item h3 {
+      margin: 0 0 8px;
+      font-family: var(--font-serif);
+      font-size: 20px;
+      font-weight: 500;
+      line-height: 26px;
+    }
+
+    .boundary-item h3 .lang-zh {
+      display: block;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    html[data-lang="zh"] .boundary-item h3 .lang-zh {
+      font-size: 18px;
+      color: var(--ink);
+      margin-top: 0;
+    }
+
+    .boundary-item p {
+      margin: 0;
+      font-size: 14px;
+      line-height: 22px;
+      color: var(--ink);
+    }
+
+    .boundary-item p .lang-zh {
+      display: block;
+      margin-top: 6px;
+      color: var(--muted);
+    }
+
+    html[data-lang="zh"] .boundary-item p .lang-zh {
+      margin-top: 0;
+      color: var(--ink);
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border-adaptive);
+      padding: 28px 0 44px;
+      font-family: var(--font-mono);
+      font-size: 13px;
+      line-height: 22px;
+      color: var(--muted);
+    }
+
+    .footer-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-links a:hover {
+      color: var(--ink);
+    }
+
+    @media (max-width: 960px) {
+      .shell,
+      .masthead-inner {
+        padding: 0 20px;
+      }
+
+      .top-nav {
+        display: none;
+      }
+
+      .wp-02-poster-row,
+      .section-head,
+      .wp-05-row,
+      .boundary-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .poster-ledger,
+      .poster-stamp,
+      .section-meta {
+        text-align: left;
+      }
+
+      .accent-rule {
+        margin-left: 0;
+      }
+
+      .wp-05-row {
+        gap: 12px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .wp-05-row,
+      .btn-primary,
+      .btn-secondary,
+      .seg-btn,
+      .row-links a {
+        transition: none !important;
+      }
+
+      .wp-05-index:has(.wp-05-row:hover) .wp-05-row:not(:hover) {
+        opacity: 1;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="https://nunupull.github.io/">
+        <img src="./icon.svg" alt="" width="24" height="24" />
+        <span>nunupull</span>
+      </a>
+      <nav class="top-nav" aria-label="Primary">
+        <a href="#catalog">Catalog</a>
+        <a href="#routing">Routing</a>
+        <a href="#formats">Open Formats</a>
+        <a href="#boundaries">Non-Goals</a>
+        <a href="./llms.txt">llms.txt</a>
+      </nav>
+      <div class="controls">
+        <div class="seg-group" role="group" aria-label="Language filter">
+          <button type="button" class="seg-btn" data-set-lang="both" aria-pressed="true">Dual</button>
+          <button type="button" class="seg-btn" data-set-lang="zh" aria-pressed="false">中文</button>
+          <button type="button" class="seg-btn" data-set-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <div class="seg-group" role="group" aria-label="Color theme">
+          <button type="button" class="seg-btn" data-set-theme="light" aria-pressed="true">Light</button>
+          <button type="button" class="seg-btn" data-set-theme="dark" aria-pressed="false">Dark</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <section class="wp-02-poster" aria-labelledby="hub-title">
+      <div class="wp-02-poster-row">
+        <div>
+          <h1 id="hub-title" class="wp-02-poster-h1">
+            <span class="lang-en">Local-first open-source software for reading, scanning, writing, and acoustics.</span>
+            <span class="lang-zh hero-zh-line">本地优先、自有密钥直连的开源阅读、视听、扫描、写作与声学工具集</span>
+          </h1>
+        </div>
+        <ul class="poster-ledger" aria-label="Portfolio facts">
+          <li><strong>6</strong> MIT repositories</li>
+          <li><strong>0</strong> accounts or relays</li>
+          <li><strong>BYOK</strong> &amp; offline local</li>
+          <li><strong>6</strong> open text formats</li>
+        </ul>
+      </div>
+
+      <div class="wp-02-poster-row wp-02-poster-row--bottom">
+        <div>
+          <p class="hero-lead">
+            <span class="lang-en">Six single-purpose desktop applications and Manifest V3 browser extensions built around verifiable engineering baselines, keeping primary data on your machine and interoperating through plain open formats.</span>
+            <span class="lang-zh">六款单一职责桌面应用与浏览器扩展：主数据全部留在本机，涉及模型或语音接口时由用户自有 API Key 或本地模型直连，并通过开放明文格式串联成完整研究与创作闭环。</span>
+          </p>
+          <div class="hero-actions">
+            <a class="btn-primary" href="#catalog">Browse 6 Projects</a>
+            <a class="btn-secondary" href="https://github.com/nunupull">GitHub Profile</a>
+            <a class="btn-secondary" href="https://nunupull.github.io/llms.txt">llms.txt</a>
+            <a class="btn-secondary" href="https://nunupull.github.io/llms-full.txt">llms-full.txt</a>
+          </div>
+        </div>
+        <div class="poster-stamp">
+          <div class="accent-rule" aria-hidden="true"></div>
+          <div>nunupull.github.io</div>
+          <div>MIT License · 2026</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="catalog" class="section" aria-labelledby="catalog-heading">
+      <div class="section-head">
+        <h2 id="catalog-heading" class="section-title">
+          <span class="lang-en">Public MIT Repositories</span>
+          <span class="lang-zh">六个公开开源项目</span>
+        </h2>
+        <p class="section-meta">6 tools · MIT · Live previews</p>
+      </div>
+
+      <div class="wp-05-index">
+        <article class="wp-05-row">
+          <div class="row-anchor">
+            <span class="row-tag"><span class="status-dot" aria-hidden="true"></span>WEB</span>
+            <span class="tabular">v1.0.6</span>
+          </div>
+          <div class="row-identity">
+            <h3>
+              <a href="https://nunupull.github.io/contextflow/">ContextFlow</a>
+              <span class="row-alt-name lang-zh">外文网页双语精读</span>
+            </h3>
+            <p class="row-summary">
+              <span class="lang-en">Document-aware bilingual web translation, MathJax/KaTeX formula preservation, click-word contextual glosses, and a local IndexedDB wordbook.</span>
+              <span class="lang-zh">结合全文语境与术语表的双语网页翻译扩展，保留数学公式与原有排版，支持单击查词原位留痕与本地生词本。</span>
+            </p>
+            <p class="row-platform">Chrome &amp; Edge MV3 · WXT · React 19 · BYOK / Ollama</p>
+          </div>
+          <div class="row-detail">
+            <p class="row-spec">
+              <span class="lang-en">Byte-identical static system prefix hits provider Prefix Cache; context-fingerprinted p2/d2 IndexedDB cache prevents cross-article drift; speculative TLS prewarm and SSE TTFT probe cut 200ms-RTT probe P50 by 6.03x (P99 5.90x). Exports Anki .tsv, .md, .csv, .json.</span>
+              <span class="lang-zh">静态系统前缀命中服务端 Prefix Cache；基于语境指纹（p2/d2）的 IndexedDB 本地缓存防跨文串译；零 token 连接预热与 SSE 首字探针使 200ms 延迟下 P50 提速 6.03x，支持导出 Anki .tsv 与 Markdown。</span>
+            </p>
+            <div class="row-links">
+              <a class="link-primary" href="https://nunupull.github.io/contextflow/">Live Preview</a>
+              <a href="https://github.com/nunupull/contextflow">GitHub</a>
+              <a href="https://github.com/nunupull/contextflow/releases">Releases</a>
+              <a href="https://nunupull.github.io/contextflow/llms.txt">llms.txt</a>
+              <a href="https://nunupull.github.io/contextflow/llms-full.txt">llms-full.txt</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="wp-05-row">
+          <div class="row-anchor">
+            <span class="row-tag"><span class="status-dot" aria-hidden="true"></span>VIDEO</span>
+            <span class="tabular">v1.0.5</span>
+          </div>
+          <div class="row-identity">
+            <h3>
+              <a href="https://nunupull.github.io/subflow/">SubFlow</a>
+              <span class="row-alt-name lang-zh">视频实时转写与双语字幕</span>
+            </h3>
+            <p class="row-summary">
+              <span class="lang-en">Live tab audio ASR for uncaptioned videos, semantic sentence merging for 2-second auto-captions, and browser-local media transcription.</span>
+              <span class="lang-zh">专注网页视频与本地音视频的双语字幕扩展，支持无字幕实时语音转写、碎轴自动字幕按句意重断句及本地多格式导出。</span>
+            </p>
+            <p class="row-platform">Chrome &amp; Edge MV3 · 16 kHz AudioWorklet · Optional Python 127.0.0.1 Helper</p>
+          </div>
+          <div class="row-detail">
+            <p class="row-spec">
+              <span class="lang-en">Offscreen AudioWorklet resamples active tab audio to 16 kHz mono PCM; adapts to sustained singing cadence, splits >= 2400ms instrumental interludes, isolates YouTube mid-roll ad clocks via epochId (SEGMENT_VERSION = 3), and exports 6 formats (.srt, .vtt, .ass, .txt, .md, .aisub.json).</span>
+              <span class="lang-zh">离屏 AudioWorklet 本地重采样 16 kHz 单声道 PCM；适配长音咏唱与 >= 2400ms 间奏切分，基于 epochId 隔离插播广告时钟，内置本地音视频工作台支持 6 种字幕与文本格式导出。</span>
+            </p>
+            <div class="row-links">
+              <a class="link-primary" href="https://nunupull.github.io/subflow/">Live Preview</a>
+              <a href="https://github.com/nunupull/subflow">GitHub</a>
+              <a href="https://github.com/nunupull/subflow/releases">Releases</a>
+              <a href="https://nunupull.github.io/subflow/llms.txt">llms.txt</a>
+              <a href="https://nunupull.github.io/subflow/llms-full.txt">llms-full.txt</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="wp-05-row">
+          <div class="row-anchor">
+            <span class="row-tag"><span class="status-dot" aria-hidden="true"></span>OPTICS</span>
+            <span class="tabular">v0.7.0</span>
+          </div>
+          <div class="row-identity">
+            <h3>
+              <a href="https://nunupull.github.io/ortho-scan/">OrthoScan</a>
+              <span class="row-alt-name lang-zh">正叶扫描</span>
+            </h3>
+            <p class="row-summary">
+              <span class="lang-en">100% offline, zero-dependency physical-optics and differential-geometry document scanner compiling ~34 KB lossless MRC or SDF vector PDF 1.7 files.</span>
+              <span class="lang-zh">零云端上传、零外部依赖的物理光学与等距几何文档扫描工作台，将斜拍阴影与弯曲书页重建为单页约 34 KB 可检索 PDF 1.7。</span>
+            </p>
+            <p class="row-platform">Single-File Browser Workbench · Windows Portable (WinRT OCR) · Node 22+ CLI</p>
+          </div>
+          <div class="row-detail">
+            <p class="row-spec">
+              <span class="lang-en">6.1 px messy-desk quad error (vs 45.1 px Canny), 1.55% 3D metric aspect error at 38 deg, 0.00% P95 ARAP spine distortion, -94.4% curved-spine width error, 1091 ms 12MP Poisson deshadowing, Kubelka-Munk red/blue pen erasure (clean-black), /OCG ink layers, and 0.0049-0.0065 pt per-word WinRT OCR.</span>
+              <span class="lang-zh">杂乱桌面寻边均值误差 6.1 px，38 度斜拍比例误差 1.55%，12MP 泊松消影 P50 1091 ms，弯曲书脊拆页宽度误差降 94.4%，Kubelka-Munk 光谱分墨去红蓝批注不伤黑字，输出 34.0 KB 无损三平面 MRC PDF 1.7 与逐词检索 OCR。</span>
+            </p>
+            <div class="row-links">
+              <a class="link-primary" href="https://nunupull.github.io/ortho-scan/">Live Preview</a>
+              <a href="https://github.com/nunupull/ortho-scan">GitHub</a>
+              <a href="https://github.com/nunupull/ortho-scan/releases">Releases</a>
+              <a href="https://nunupull.github.io/ortho-scan/llms.txt">llms.txt</a>
+              <a href="https://nunupull.github.io/ortho-scan/llms-full.txt">llms-full.txt</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="wp-05-row">
+          <div class="row-anchor">
+            <span class="row-tag"><span class="status-dot" aria-hidden="true"></span>LATEX</span>
+            <span class="tabular">v2.3.0</span>
+          </div>
+          <div class="row-identity">
+            <h3>
+              <a href="https://nunupull.github.io/foreign-press-pdf/">Foreign Press PDF</a>
+              <span class="row-alt-name lang-zh">外刊精读 PDF</span>
+            </h3>
+            <p class="row-summary">
+              <span class="lang-en">Two-pass XeLaTeX/Tectonic study-guide engine turning English articles or Markdown into printable bilingual PDFs with page-aligned margin vocabulary.</span>
+              <span class="lang-zh">将英文外刊长文或 Markdown 排版为可打印或平板手写批注的双语精读 PDF 讲义，附当页对齐页边词汇栏、思维导图与长难句解析。</span>
+            </p>
+            <p class="row-platform">Chrome &amp; Edge MV3 · Local Python Host · Portable Tectonic (Win64 v2.2.1 binary)</p>
+          </div>
+          <div class="row-detail">
+            <p class="row-spec">
+              <span class="lang-en">Two-pass zsavepos measurement packs current-page vocabulary first and caps overflow at 2 high-priority cards with P-page badges; external savebox TikZ mind map prevents overlap; 15-publication DOM pruning runs at P50 ~7.5 ms (3,192 nodes) and exports companion .tsv, .md, and .tex.</span>
+              <span class="lang-zh">两遍 zsavepos 坐标实测锁定词汇与正文同页对齐，跨页顺延硬上限 2 张并附来源页码徽标；外部测量 TikZ 导图防重叠；15 家媒体声明式剪枝提取 P50 约 7.5 ms，同步输出 Anki .tsv、.md 与 .tex 源码。</span>
+            </p>
+            <div class="row-links">
+              <a class="link-primary" href="https://nunupull.github.io/foreign-press-pdf/">Live Preview</a>
+              <a href="https://github.com/nunupull/foreign-press-pdf">GitHub</a>
+              <a href="https://github.com/nunupull/foreign-press-pdf/releases">Releases</a>
+              <a href="https://nunupull.github.io/foreign-press-pdf/llms.txt">llms.txt</a>
+              <a href="https://nunupull.github.io/foreign-press-pdf/llms-full.txt">llms-full.txt</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="wp-05-row">
+          <div class="row-anchor">
+            <span class="row-tag"><span class="status-dot" aria-hidden="true"></span>CANVAS</span>
+            <span class="tabular">v0.2.0</span>
+          </div>
+          <div class="row-identity">
+            <h3>
+              <a href="https://nunupull.github.io/cure/">Cure</a>
+              <span class="row-alt-name lang-zh">二维白板与连续长文写作</span>
+            </h3>
+            <p class="row-summary">
+              <span class="lang-en">Local-first spatial whiteboard synced live with continuous manuscripts on Node 24 node:sqlite WAL and Yjs CRDT, plus offline mobile PWA and Docker sync.</span>
+              <span class="lang-zh">基于 node:sqlite WAL 与 Yjs CRDT 的本地优先二维白板与连续长文实时双向同步写作应用，含离线手机端 PWA 与单容器自托管同步服。</span>
+            </p>
+            <p class="row-platform">Windows Electron · @cure/mobile PWA · Single-Container Docker Sync · CLI</p>
+          </div>
+          <div class="row-detail">
+            <p class="row-spec">
+              <span class="lang-en">579.14 kB initial renderer bundle; rbush indexes 10,000 cards in 47 ms and renders 9,200 visible cards at 8.00 ms/frame via canvas LOD; HTTP 206 Range 7-page LRU PDF reader with WinRT OCR; ADR 0001-0002 enforce (serverOrigin, vaultId) isolation, SHA-256 attachment verification, and bidirectional .md/.canvas export.</span>
+              <span class="lang-zh">初始包 579.14 kB，rbush 索引万级卡片耗时 47 ms，缩远单次画布批绘 9,200 卡片仅 8.00 ms/帧；HTTP 206 流式 7 页 LRU PDF 阅读与 WinRT OCR；ADR 0001-0002 强制按库隔离同步与附件 SHA-256 校验，双向支持 .md 与 .canvas。</span>
+            </p>
+            <div class="row-links">
+              <a class="link-primary" href="https://nunupull.github.io/cure/">Live Preview</a>
+              <a href="https://github.com/nunupull/cure">GitHub</a>
+              <a href="https://github.com/nunupull/cure/releases">Releases</a>
+              <a href="https://nunupull.github.io/cure/llms.txt">llms.txt</a>
+              <a href="https://nunupull.github.io/cure/llms-full.txt">llms-full.txt</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="wp-05-row">
+          <div class="row-anchor">
+            <span class="row-tag"><span class="status-dot" aria-hidden="true"></span>AUDIO</span>
+            <span class="tabular">v1.0.1</span>
+          </div>
+          <div class="row-identity">
+            <h3>
+              <a href="https://nunupull.github.io/meteor-studio/">Meteor Studio</a>
+              <span class="row-alt-name lang-zh">水月雨流星 PEQ 与响度盲测台</span>
+            </h3>
+            <p class="row-summary">
+              <span class="lang-en">32-stage double-precision Web Audio PEQ workbench, loudness-matched A/B, Elo and ABX blind tests, ear-canal sweep, and verified Equalizer APO bridge.</span>
+              <span class="lang-zh">面向水月雨流星与水解贰式：钛的 32 段双精度 PEQ 调音台、自动响度对齐盲测、耳道驻波扫频与 Equalizer APO 互斥全局配置工具。</span>
+            </p>
+            <p class="row-platform">Zero-Install Web Audio Studio · Windows Electron (Equalizer APO Bridge)</p>
+          </div>
+          <div class="row-detail">
+            <p class="row-spec">
+              <span class="lang-en">Unified 32-stage DF2T DSP budget (20 user PEQ bands + macro shelves + ISO-226) drives FR plot, -1.5 dB preamp, AudioWorklet, and APO export identically; -12 dBFS capped 4 kHz-11.5 kHz resonance sweep; verified mutual bypass prevents double-EQ stacking. Imports/exports .txt and .json presets.</span>
+              <span class="lang-zh">统一 32 段双精度 DF2T 链路确保曲线、-1.5 dB 裕量、试听与 APO 导出完全一致；-12 dBFS 硬限幅 4 kHz-11.5 kHz 耳道扫频定位刺耳峰；实机校验 APO 互斥旁路杜绝双重叠加失真，支持 .txt 与 Poweramp .json 互通。</span>
+            </p>
+            <div class="row-links">
+              <a class="link-primary" href="https://nunupull.github.io/meteor-studio/">Live Preview</a>
+              <a href="https://github.com/nunupull/meteor-studio">GitHub</a>
+              <a href="https://github.com/nunupull/meteor-studio/releases">Releases</a>
+              <a href="https://nunupull.github.io/meteor-studio/llms.txt">llms.txt</a>
+              <a href="https://nunupull.github.io/meteor-studio/llms-full.txt">llms-full.txt</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="routing" class="section" aria-labelledby="routing-heading">
+      <div class="section-head">
+        <h2 id="routing-heading" class="section-title">
+          <span class="lang-en">Symptom-to-Tool Routing</span>
+          <span class="lang-zh">按具体痛点快速选择工具</span>
+        </h2>
+        <p class="section-meta">Direct task-to-repository dispatch</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="ed-table">
+          <thead>
+            <tr>
+              <th>Observed Problem Symptom / 遇到的具体痛点</th>
+              <th>Tool / 对应工具</th>
+              <th>Underlying Mechanism / 底层解法</th>
+              <th>Start / 入口</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <span class="lang-en">Web bilingual translation breaks MathJax/KaTeX formulas, drifts on technical terms, or paywalls BYOK context.</span>
+                <span class="lang-zh">外文网页双语翻译破坏数学公式与代码排版、术语前后漂移，或自带 API Key 仍需付费解锁全文语境。</span>
+              </td>
+              <td><strong>ContextFlow</strong></td>
+              <td>
+                <span class="lang-en">DOM token masking + static Prefix Cache + p2/d2 IndexedDB cache</span>
+                <span class="lang-zh">标准 DOM 节点占位还原 + 静态前缀缓存 + 语境指纹本地缓存</span>
+              </td>
+              <td><a class="table-link" href="https://nunupull.github.io/contextflow/">Preview</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="lang-en">Foreign video has no captions, 2-second auto-captions break mid-clause, or concert music freezes subtitles.</span>
+                <span class="lang-zh">外语公开课无原生字幕、YouTube 自动字幕两秒碎轴直译支离破碎，或有背景音乐与插播广告时字幕错位。</span>
+              </td>
+              <td><strong>SubFlow</strong></td>
+              <td>
+                <span class="lang-en">16 kHz AudioWorklet live ASR + syntactic merging + ad epoch isolation</span>
+                <span class="lang-zh">离屏 16 kHz 实时采集 + 语义重断句与间奏切分 + 广告时钟隔离</span>
+              </td>
+              <td><a class="table-link" href="https://nunupull.github.io/subflow/">Preview</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="lang-en">Smartphone document photo has hand shadows, curved spine, crumpled creases, red exam ink, or glare—and must stay offline.</span>
+                <span class="lang-zh">手机拍书或试卷有手影、弯曲书脊、折痕反光或红蓝笔批注，需要纯离线去批注且导出几十 KB 可检索 PDF。</span>
+              </td>
+              <td><strong>OrthoScan</strong></td>
+              <td>
+                <span class="lang-en">3D metric crop + SO(2) ARAP + Poisson deshadow + Kubelka-Munk MRC PDF</span>
+                <span class="lang-zh">单目三维校正 + ARAP 等距展平 + 泊松消影 + 光谱分墨与 34 KB MRC</span>
+              </td>
+              <td><a class="table-link" href="https://nunupull.github.io/ortho-scan/">Preview</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="lang-en">Need a printable or iPad-annotatable bilingual article handout where vocabulary stays on the exact same page.</span>
+                <span class="lang-zh">想把英文外刊排成适合纸质打印或平板手写批注的双语讲义，且页边词汇栏严格锁定在生词出现的同一页。</span>
+              </td>
+              <td><strong>Foreign Press PDF</strong></td>
+              <td>
+                <span class="lang-en">Two-pass zsavepos LaTeX pagination + self-measuring TikZ mind map</span>
+                <span class="lang-zh">两遍 zsavepos 高度实测防跨页瀑布 + 外部测量 TikZ 导图 + Anki 导出</span>
+              </td>
+              <td><a class="table-link" href="https://nunupull.github.io/foreign-press-pdf/">Preview</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="lang-en">Organizing PDF excerpts on a 2D canvas forces manual copy-out into a draft, and cloud note tools lock local vaults.</span>
+                <span class="lang-zh">在白板上理完文献卡片还得手动复制拼接成长文，希望本地 SQLite 存储并支持自托管同步与手机离线批注。</span>
+              </td>
+              <td><strong>Cure</strong></td>
+              <td>
+                <span class="lang-en">Single Yjs Y.Doc projecting 4 views + node:sqlite WAL + rbush LOD</span>
+                <span class="lang-zh">单一 Yjs 文档四视图同步 + node:sqlite WAL + 手机 PWA 与单容器同步</span>
+              </td>
+              <td><a class="table-link" href="https://nunupull.github.io/cure/">Preview</a></td>
+            </tr>
+            <tr>
+              <td>
+                <span class="lang-en">Manual EQ comparisons are biased by volume jumps, 6-10 kHz ear-canal peaks sting, or Equalizer APO stacks double EQ.</span>
+                <span class="lang-zh">调音盲测受音量差误导、高频耳道驻波峰刺耳难定位，或软件试听与 Equalizer APO 双重叠加导致破音。</span>
+              </td>
+              <td><strong>Meteor Studio</strong></td>
+              <td>
+                <span class="lang-en">32-stage DF2T DSP + loudness-matched blind tests + verified APO bypass</span>
+                <span class="lang-zh">32 段双精度统一链路 + 自动响度对齐盲测 + 实机校验 APO 互斥旁路</span>
+              </td>
+              <td><a class="table-link" href="https://nunupull.github.io/meteor-studio/">Preview</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="formats" class="section" aria-labelledby="formats-heading">
+      <div class="section-head">
+        <h2 id="formats-heading" class="section-title">
+          <span class="lang-en">Open-Format Interoperability</span>
+          <span class="lang-zh">开放明文格式协同闭环</span>
+        </h2>
+        <p class="section-meta">6 plain open formats · Zero lock-in</p>
+      </div>
+
+      <div class="table-wrap">
+        <table class="ed-table">
+          <thead>
+            <tr>
+              <th>Format / 格式</th>
+              <th>Produced By / 生成工具</th>
+              <th>Consumed By / 承接工具与生态</th>
+              <th>Workflow Role / 协同作用</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="mono-badge">.md</span></td>
+              <td>ContextFlow, SubFlow, Foreign Press PDF, Cure</td>
+              <td>Cure, Git, plain-text Markdown editors</td>
+              <td>
+                <span class="lang-en">Bilingual wordbooks, video transcripts, article digests, and continuous manuscripts linked in plaintext.</span>
+                <span class="lang-zh">双语生词摘录、课程字幕文稿、外刊双语对照与连续长文草稿均以纯文本 Markdown 自由流转。</span>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="mono-badge">.tsv</span></td>
+              <td>ContextFlow, Foreign Press PDF</td>
+              <td>Anki, spreadsheet &amp; spaced-repetition decks</td>
+              <td>
+                <span class="lang-en">Contextual vocabulary cards carrying original bilingual sentence snapshots, phonetics, and source URLs.</span>
+                <span class="lang-zh">携带当前原句双语快照、英美音标与来源链接的制表符词汇表，免清洗一键导入 Anki。</span>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="mono-badge">.srt</span></td>
+              <td>SubFlow</td>
+              <td>Local media players, NLE editors, Cure notes</td>
+              <td>
+                <span class="lang-en">Time-aligned bilingual subtitles alongside .vtt, .ass, .txt, and .aisub.json from web or local audio/video.</span>
+                <span class="lang-zh">经语义重断句与全片术语统一的双语时间轴字幕（同步支持 .vtt / .ass / .txt / .aisub.json）。</span>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="mono-badge">.pdf</span></td>
+              <td>OrthoScan, Foreign Press PDF</td>
+              <td>Cure streaming PDF reader, printers, tablets</td>
+              <td>
+                <span class="lang-en">~34 KB searchable MRC / SDF vector scans and two-pass LaTeX bilingual handouts ingested directly into Cure.</span>
+                <span class="lang-zh">正叶扫描生成的约 34 KB 可检索 MRC 扫描件与外刊精读打印讲义，可直接拖入 Cure 建卡片摘录。</span>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="mono-badge">.canvas</span></td>
+              <td>Cure</td>
+              <td>JSON Canvas 1.0 compatible visual tools</td>
+              <td>
+                <span class="lang-en">Bidirectional open spatial layout exchange preserving card coordinates, groups, and directional edges.</span>
+                <span class="lang-zh">遵循 JSON Canvas 1.0 开放规范的二维白板双向导入导出，保留卡片坐标、分组与连线拓扑。</span>
+              </td>
+            </tr>
+            <tr>
+              <td><span class="mono-badge">.txt</span></td>
+              <td>Meteor Studio, SubFlow</td>
+              <td>Equalizer APO, Squiglink, Wavelet, plain-text logs</td>
+              <td>
+                <span class="lang-en">Verified Equalizer APO ParametricEQ.txt filters, Squiglink FR curves (plus Poweramp .json), and plain transcripts.</span>
+                <span class="lang-zh">经实机校验的 Equalizer APO 滤波器配置、Squiglink 频响曲线（附 Poweramp .json）及纯文本逐字稿。</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="boundaries" class="section" aria-labelledby="boundaries-heading">
+      <div class="section-head">
+        <h2 id="boundaries-heading" class="section-title">
+          <span class="lang-en">Deliberate Non-Goals</span>
+          <span class="lang-zh">刻意不做的边界</span>
+        </h2>
+        <p class="section-meta">Explicit architectural commitments</p>
+      </div>
+
+      <div class="boundary-grid">
+        <div class="boundary-item">
+          <h3>
+            <span class="lang-en">Zero accounts, relay servers, or BYOK paywalls</span>
+            <span class="lang-zh">不设账号体系、不建中间转发服、不给自有密钥设付费墙</span>
+          </h3>
+          <p>
+            <span class="lang-en">Primary state stays in local SQLite WAL, IndexedDB, or standalone files. Network calls only leave the device when the user invokes their own configured LLM/ASR endpoint or self-hosted sync container.</span>
+            <span class="lang-zh">主数据默认留在本地 SQLite、IndexedDB 或单机文件中；仅在用户主动配置自有模型接口、本机 Ollama 或自托管 Docker 容器时发起直连请求，导出设置自动剥离密钥。</span>
+          </p>
+        </div>
+
+        <div class="boundary-item">
+          <h3>
+            <span class="lang-en">Strict single-purpose repository separation</span>
+            <span class="lang-zh">坚持单一职责隔离，拒绝万能全家桶拼凑</span>
+          </h3>
+          <p>
+            <span class="lang-en">ContextFlow never requests audio capture permissions; SubFlow filters out muted looping videos on article pages; Foreign Press PDF isolates LaTeX compilation from daily web browsing.</span>
+            <span class="lang-zh">ContextFlow 严禁申请标签页录音权限，SubFlow 自动屏蔽文章页静音循环背景视频，外刊排版引擎与日常阅读插件彻底解耦，互不污染页面与权限边界。</span>
+          </p>
+        </div>
+
+        <div class="boundary-item">
+          <h3>
+            <span class="lang-en">Zero generative pixel hallucination or silent DSP truncation</span>
+            <span class="lang-zh">文档扫描零神经网络改字幻觉，音频链路零静默截断</span>
+          </h3>
+          <p>
+            <span class="lang-en">OrthoScan relies exclusively on deterministic optics and differential geometry so digits and seals are never hallucinated. Meteor Studio enforces a unified 32-stage budget and verifies APO mounting before bypassing internal DSP.</span>
+            <span class="lang-zh">正叶扫描全程采用确定性光学与几何算法，杜绝生成式模型篡改数字或印章；Meteor Studio 统一 32 段双精度链路并实机校验 APO 挂载，杜绝试听与导出不一致。</span>
+          </p>
+        </div>
+
+        <div class="boundary-item">
+          <h3>
+            <span class="lang-en">Verifiable regression baselines over unverified claims</span>
+            <span class="lang-zh">只写实测可复现数据，严守数据隔离与原子回滚</span>
+          </h3>
+          <p>
+            <span class="lang-en">Every repository ships reproducible test/benchmark commands, architecture decision records (docs/decisions/), monthly Dependabot hygiene, and strict local-vault isolation with SHA-256 attachment verification.</span>
+            <span class="lang-zh">每个仓库均公开架构决策记录（ADR）与可复现基准命令；本地存储执行迁移前热备、按源分库隔离与附件 SHA-256 校验，宁可跳过发版也不合入未经实证的改动。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div>nunupull · Local-First MIT Software Hub</div>
+      <div class="footer-links">
+        <a href="https://nunupull.github.io/llms.txt">llms.txt</a>
+        <a href="https://nunupull.github.io/llms-full.txt">llms-full.txt</a>
+        <a href="https://nunupull.github.io/robots.txt">robots.txt</a>
+        <a href="https://nunupull.github.io/sitemap.xml">sitemap.xml</a>
+        <a href="https://github.com/nunupull">GitHub</a>
+        <a href="https://github.com/nunupull/nunupull/blob/main/ENGINEERING_CONSTITUTION.md">Constitution</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var themeBtns = document.querySelectorAll('[data-set-theme]');
+      var langBtns = document.querySelectorAll('[data-set-lang]');
+
+      function applyTheme(theme) {
+        var next = theme === 'dark' ? 'dark' : 'light';
+        root.setAttribute('data-theme', next);
+        themeBtns.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-set-theme') === next));
+        });
+        try {
+          window.localStorage.setItem('nunupull_hub_theme', next);
+        } catch (err) {
+          // ignore storage restrictions
+        }
+      }
+
+      function applyLang(lang) {
+        var next = lang === 'zh' || lang === 'en' ? lang : 'both';
+        root.setAttribute('data-lang', next);
+        langBtns.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', String(btn.getAttribute('data-set-lang') === next));
+        });
+        try {
+          window.localStorage.setItem('nunupull_hub_lang', next);
+        } catch (err) {
+          // ignore storage restrictions
+        }
+      }
+
+      themeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyTheme(btn.getAttribute('data-set-theme'));
+        });
+      });
+
+      langBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLang(btn.getAttribute('data-set-lang'));
+        });
+      });
+
+      try {
+        var savedTheme = window.localStorage.getItem('nunupull_hub_theme');
+        if (savedTheme === 'dark' || savedTheme === 'light') applyTheme(savedTheme);
+        var savedLang = window.localStorage.getItem('nunupull_hub_lang');
+        if (savedLang === 'zh' || savedLang === 'en' || savedLang === 'both') applyLang(savedLang);
+      } catch (err) {
+        // ignore storage restrictions
+      }
+    })();
+  </script>
+</body>
+</html>
